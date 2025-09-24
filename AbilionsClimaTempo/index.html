@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AbillionsClimaTempo</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">
+                <i class="fas fa-cloud-sun"></i>
+                AbillionsClimaTempo
+            </h1>
+            <div class="theme-toggle">
+                <button id="themeToggle" class="theme-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </header>
+
+        <main class="main">
+            <section class="search-section">
+                <div class="search-container">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="cityInput" placeholder="Digite o nome da cidade...">
+                        <button id="searchBtn" class="search-btn">Buscar</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="weather-section">
+                <div class="current-weather" id="currentWeather">
+                    <div class="weather-loading" id="weatherLoading">
+                        <div class="loading-spinner"></div>
+                        <p>Carregando dados do clima...</p>
+                    </div>
+                </div>
+
+                <div class="forecast-section" id="forecastSection">
+                    <h3>Previsão de 5 dias</h3>
+                    <div class="forecast-container" id="forecastContainer">
+                        <!-- Forecast cards will be inserted here -->
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 AbillionsClimaTempo. Dados fornecidos por OpenWeatherMap.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
